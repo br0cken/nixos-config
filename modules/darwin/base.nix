@@ -63,6 +63,7 @@
         "bitwarden"
         "discord"
         "eurkey"
+        "firefox"
         "ghostty"
         "iina"
         "obsidian"

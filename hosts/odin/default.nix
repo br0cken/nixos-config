@@ -32,8 +32,9 @@
     pkiBundle = "/var/lib/sbctl";
   };
 
-  # Use latest kernel.
-  boot.kernelPackages = pkgs.linuxPackages_latest;
+  # Pinned to 7.3: nvidia legacy_580 (Pascal) fails to build against 7.4 (DRM API changes).
+  # TODO: switch back to linuxPackages_latest once the driver supports 7.4.
+  boot.kernelPackages = pkgs.linuxPackages_7_3;
 
   networking.hostName = "odin"; # Define your hostname.
 
